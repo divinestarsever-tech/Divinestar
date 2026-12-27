@@ -218,13 +218,30 @@ export default function ManufacturingPage() {
 
       {/* 6. RESOURCE EFFICIENCY */}
       <Section className="bg-[var(--color-brand-white)]" withFluidVertical>
-        <div className="w-full max-w-4xl">
-          <h2 className="text-[length:var(--fluid-h2)] font-bold tracking-tight text-[var(--color-brand-graphite)] mb-6 leading-tight">
-            Resource Efficiency
-          </h2>
-          <p className="text-lg text-[var(--color-brand-text-secondary)] leading-relaxed">
-            We operate a 75 kW captive solar power plant, helping reduce conventional energy consumption and supporting more efficient and responsible manufacturing practices.
-          </p>
+        <div className="w-full max-w-[1600px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+          <div className="lg:col-span-5">
+            <div className="flex items-center gap-4 mb-6">
+              <div className="w-8 h-[1px] bg-[var(--color-brand-graphite)]/30" />
+              <span className="text-xs font-mono text-[var(--color-brand-graphite)]/50 tracking-[0.3em] uppercase">
+                06 / Sustainability
+              </span>
+            </div>
+            <h2 className="text-[length:var(--fluid-h2)] font-bold tracking-tight text-[var(--color-brand-graphite)] mb-6 leading-tight">
+              Resource Efficiency
+            </h2>
+            <p className="text-lg text-[var(--color-brand-text-secondary)] leading-relaxed">
+              We operate a 75 kW captive solar power plant, helping reduce conventional energy consumption and supporting more efficient and responsible manufacturing practices.
+            </p>
+          </div>
+          <div className="lg:col-span-7">
+            <div className="p-3 md:p-4 bg-[var(--color-brand-panel)] border border-[var(--color-brand-line)] shadow-sm">
+              <img
+                src="/images/manufacturing/solar_plant.jpg"
+                alt="75 kW Captive Solar Power Plant at Divine Star Facility"
+                className="aspect-[16/9] w-full object-cover"
+              />
+            </div>
+          </div>
         </div>
       </Section>
 

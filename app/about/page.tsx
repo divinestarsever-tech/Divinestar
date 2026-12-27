@@ -205,14 +205,21 @@ export default function AboutPage() {
 
       {/* 6. CERTIFICATIONS & MEMBERSHIPS */}
       <Section className="bg-[var(--color-brand-white)]" withFluidVertical>
-        <div className="w-full flex flex-col items-center text-center">
+        <div className="w-full max-w-4xl mx-auto flex flex-col items-center text-center">
           <h2 className="text-[length:var(--fluid-h2)] font-bold tracking-tight text-[var(--color-brand-graphite)] mb-6 leading-tight">
             Certifications & Memberships
           </h2>
-          <div className="bg-[var(--color-brand-panel)] px-8 py-6 border border-[var(--color-brand-line)] w-full md:w-auto">
+          <div className="bg-[var(--color-brand-panel)] px-8 py-6 border border-[var(--color-brand-line)] w-full md:w-auto mb-10">
             <p className="text-lg font-medium text-[var(--color-brand-graphite)]">
               RJC, SMETA
             </p>
+          </div>
+          <div className="w-full max-w-2xl p-3 md:p-4 bg-[var(--color-brand-panel)] border border-[var(--color-brand-line)] shadow-sm">
+            <img
+              src="/images/rjc_certificate.jpg"
+              alt="Responsible Jewellery Council (RJC) Certified Member Certificate — Divine Star"
+              className="w-full h-auto object-cover"
+            />
           </div>
         </div>
       </Section>

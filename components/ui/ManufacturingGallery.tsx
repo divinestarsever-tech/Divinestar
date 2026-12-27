@@ -5,9 +5,9 @@ import React, { useState, useEffect } from "react";
 const galleryImages = [
   { src: "/images/manufacturing/gallery_1.jpg", alt: "Rough Inspection" },
   { src: "/images/manufacturing/gallery_2.jpg", alt: "Precision Cutting" },
-  { src: "/images/manufacturing/craft_hands.jpg", alt: "Master Craftsmanship" },
+  { src: "/images/manufacturing/gallery_3.jpg", alt: "Master Craftsmanship" },
   { src: "/images/process/polishing.jpg", alt: "Diamond Polishing" },
-  { src: "/images/manufacturing/tech_laser.jpg", alt: "Advanced Technology" },
+  { src: "/images/manufacturing/gallery_5.jpg", alt: "Advanced Technology" },
   { src: "/images/manufacturing/quality_inspection.jpg", alt: "Quality Assurance" },
 ];
 
